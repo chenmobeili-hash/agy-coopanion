@@ -75,3 +75,7 @@ SOFTWARE.
 ## Compatibility monitor
 
 The discovery, Issue-state, retry and proposal lifecycle in `scripts/compatibility/` adapts takboo/dsh-session-bin and takboo/dsh-usage-state. Copyright (c) 2026 takboo; the MIT notice is preserved in [scripts/compatibility/LICENSE](scripts/compatibility/LICENSE). Project-specific candidate packaging, companion installation and Desktop integration are maintained here.
+
+## Corresponding source for `dist/`
+
+`dist/bridge.js` and the `dist/*.cjs` files in this repository are included as-is from `@takboo/dsh-coopanion@0.4.27`. Their corresponding source is the tagged release [takboo/dsh-coopanion@v0.4.27](https://github.com/takboo/dsh-coopanion/tree/v0.4.27) ([Release notes](https://github.com/takboo/dsh-coopanion/releases/tag/v0.4.27)).
