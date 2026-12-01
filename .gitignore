@@ -1,0 +1,21 @@
+# Electron and npm dependencies (hundreds of MB; do not commit)
+node_modules/
+
+# Logs and OS junk
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+.DS_Store
+Thumbs.db
+
+# Local env and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor
+.idea/
+.vscode/
+*.swp

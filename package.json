@@ -1,0 +1,21 @@
+{
+  "name": "agy-coopanion",
+  "version": "0.1.0",
+  "description": "Standalone Antigravity (agy acp) desktop pet built on the dsh-coopanion Electron runtime",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "agy-coopanion": "./src/agy-host.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/agy-host.mjs",
+    "smoke-test": "node ./src/agy-host.mjs --smoke-test --model gemini-4-carbon --thought low"
+  },
+  "dependencies": {
+    "dompurify": "3.4.17",
+    "electron": "44.7.0",
+    "fflate": "0.8.3",
+    "marked": "18.1.1",
+    "zod": "4.6.5"
+  }
+}
